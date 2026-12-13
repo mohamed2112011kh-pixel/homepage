@@ -1,0 +1,29 @@
+HTML Tags:
+1. nav
+2. header
+3. main
+4. section
+5. footer
+6. ul
+7. li
+8. a
+9. button
+10. div
+
+CSS Properties:
+1. font-family
+2. background-color
+3. color
+4. margin-bottom
+5. font-size
+6. padding
+7. border-radius
+8. box-shadow
+9. transition
+10. transform
+
+JavaScript:
+JavaScript adds interactivity by displaying a greeting message when the user clicks the button.
+
+Bootstrap:
+Bootstrap is used to create a responsive navigation bar, buttons, cards, containers, and grid layouts.
